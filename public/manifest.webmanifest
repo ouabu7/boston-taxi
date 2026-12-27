@@ -1,0 +1,10 @@
+{
+  "name": "Boston Taxi",
+  "short_name": "Boston Taxi",
+  "description": "Bo‘ston tumani uchun taksi xizmati",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f2",
+  "theme_color": "#f6c900",
+  "lang": "uz"
+}
