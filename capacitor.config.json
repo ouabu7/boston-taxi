@@ -1,0 +1,8 @@
+{
+  "appId": "uz.bostontaxi.app",
+  "appName": "Boston Taxi",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
